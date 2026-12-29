@@ -1,0 +1,1 @@
+{"cpu_percent":{"warning":70,"critical":90},"free_memory_mib":{"warning":200,"critical":100},"interface_errors_delta":{"warning":1,"critical":10},"interface_discards_delta":{"warning":5,"critical":50},"etherchannel":{"expected_members":2,"expected_speed_mbps":20},"wan":{"expected_speed_mbps":10}}

@@ -1,0 +1,10 @@
+/config/
+evidence/
+logs/
+state/
+reports/
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key

@@ -1,0 +1,8 @@
+config/devices.json
+reports/
+logs/
+state/
+__pycache__/
+*.pyc
+.snmp/
+.env*

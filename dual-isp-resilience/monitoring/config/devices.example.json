@@ -1,0 +1,4 @@
+{"devices":[
+  {"hostname":"LAB-EDGE","ip":"192.0.2.10","role":"Router","site":"Lab","profile":"default","security":"authPriv"},
+  {"hostname":"LAB-SW","ip":"192.0.2.11","role":"Switch","site":"Lab","profile":"default","security":"authPriv"}
+]}
